@@ -35,7 +35,8 @@ func NewProvider() pb.ProviderServer { return &provider{} }
 // is its pass-through CLI grammar rather than a structured plugin_input. command:cmd is a FLAT
 // command (Box + Command positionals), so it declares no Subcommands.
 func NewMeta() pb.PluginMetaServer {
-	return sdk.NewMeta([]sdk.ProvidedCapability{{Class: "command", Word: "cmd"}},
+	return sdk.NewMeta(
+		[]sdk.ProvidedCapability{{Class: "command", Word: "cmd"}},
 		schemaFS)
 }
 
