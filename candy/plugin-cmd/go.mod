@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	cuelang.org/go v0.16.1
-	github.com/opencharly/sdk v0.2026341.1003
+	github.com/opencharly/sdk v0.2026341.1038
 )
 
 require (
@@ -41,7 +41,7 @@ require (
 	github.com/mattn/go-isatty v0.0.17 // indirect
 	github.com/mitchellh/go-wordwrap v1.0.1 // indirect
 	github.com/oklog/run v1.1.0 // indirect
-	github.com/opencharly/spec v0.2026340.1309
+	github.com/opencharly/spec v0.2026341.918
 	golang.org/x/sys v0.48.0 // indirect
 	golang.org/x/text v0.42.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260825221802-da73d73af1c5 // indirect
