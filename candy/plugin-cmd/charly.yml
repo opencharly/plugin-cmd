@@ -1,7 +1,7 @@
 plugin-cmd:
     candy:
         description: |-
-            COMPILED-IN charly COMMAND-class plugin owning the externalized `charly cmd` command
+            COMPILED-IN charly COMMAND-class plugin owning the `charly cmd` command
             (#118 loader+check-tail cone) — run a single command in a running container with an
             optional desktop notification on completion.
 
@@ -12,8 +12,7 @@ plugin-cmd:
             thing it cannot do is the interactive exec, which is deploy-lifecycle machinery
             (dispatchLifecycleTarget → OpAttach): it dispatches the op="cmd" pod-lifecycle
             action over the reverse channel with INHERITED stdio, so the `-i` interactive
-            stream reaches the operator. The former hidden `charly __cmd` core reentry is
-            DELETED (K-wave 2) — the op="cmd" dispatch is plugin-side, so no charly-core symbol
+            stream reaches the operator. The op="cmd" dispatch is plugin-side, so no charly-core symbol
             crosses the boundary; the plugin imports the sdk module alone.
 
             cmd is COMPILED-IN (listed in charly/charly.yml compiled_plugins) BECAUSE its
