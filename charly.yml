@@ -1,3 +1,4 @@
+repo: opencharly/plugin-cmd
 # Makes this plugin repo a PROJECT so its own candy is actually gated.
 #
 # Without a root charly.yml the repo is "project-less": charly scans NO candies at all,
